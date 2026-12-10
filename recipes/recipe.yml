@@ -44,7 +44,7 @@ modules:
 
   - type: default-flatpaks
     configurations:
-      - notify: true
+      - notify: false
         scope: user
         install:
           - org.mozilla.firefox
