@@ -11,6 +11,10 @@ modules:
       - source: system
         destination: /
 
+  - type: bling
+    install:
+      - rpmfusion
+
   - type: dnf
     install:
       packages:
@@ -30,8 +34,6 @@ modules:
         - tmux
         - tuigreet
         - xdg-desktop-portal-wlr
-        - zathura
-        - zathura-plugins-all
     remove:
       packages:
         - firefox
